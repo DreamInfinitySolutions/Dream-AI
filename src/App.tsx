@@ -33,7 +33,7 @@ function loadStored<T>(key: string, fallback: T): T {
 
 const SECTION_LABELS: Record<NavSection, string> = {
   overview: "Overview",
-  assistant: "Dream AI Assistant",
+  assistant: "Infinity X AI Assistant",
   support: "Support & Auto-Replies",
   data: "Data Search & Filter",
   study: "Study Brief & Layers",
