@@ -1,3 +1,4 @@
+
 import React, { useEffect, useRef, useState } from "react";
 import {
   Send,
@@ -152,7 +153,7 @@ export const AssistantChatView: React.FC<AssistantChatViewProps> = ({
           <div className="flex items-center gap-2.5 min-w-0">
             <Sparkles className="w-4 h-4 text-[#8B7CF8] shrink-0" />
             <h2 className="font-display text-[15px] font-semibold text-white truncate">
-              Dream AI
+              Infinity X AI
             </h2>
             <span className="text-[#475569]" aria-hidden="true">
               ·
@@ -178,12 +179,12 @@ export const AssistantChatView: React.FC<AssistantChatViewProps> = ({
             <div className="h-full flex flex-col items-center justify-center text-center py-12 px-4">
               <img
                 src="/assets/aistudio/1797257405174_caaee118.png"
-                alt="Dream AI"
+                alt="Infinity X AI"
                 referrerPolicy="no-referrer"
                 className="w-16 h-16 rounded-2xl object-cover border border-white/15 mb-4"
               />
               <h3 className="font-display text-lg font-semibold text-white">
-                How can Dream AI help today?
+                How can Infinity X AI help today?
               </h3>
               <p className="mt-1.5 text-sm text-[#94A3B8] max-w-md leading-relaxed">
                 Ask a study doubt, filter your courses and notes, organize daily
@@ -263,7 +264,7 @@ export const AssistantChatView: React.FC<AssistantChatViewProps> = ({
             type="text"
             value={input}
             onChange={(e) => setInput(e.target.value)}
-            placeholder={`Message Dream AI (${activeMode})...`}
+            placeholder={`Message Infinity X AI (${activeMode})...`}
             className="flex-1 bg-[#171B30] border border-white/[0.08] focus:border-[#6D5DF6]/70 rounded-xl px-4 py-2.5 text-sm text-white placeholder-[#64748B] focus:outline-none transition-colors"
           />
           <button
@@ -279,3 +280,4 @@ export const AssistantChatView: React.FC<AssistantChatViewProps> = ({
     </div>
   );
 };
+    
