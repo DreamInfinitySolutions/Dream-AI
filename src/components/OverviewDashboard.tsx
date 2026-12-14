@@ -1,3 +1,4 @@
+
 import React, { useState } from "react";
 import {
   Mail,
@@ -119,18 +120,14 @@ export const OverviewDashboard: React.FC<OverviewDashboardProps> = ({
 
   return (
     <div className="space-y-5">
-      {/* Row 1: 3 Equal Columns matching Screenshot */}
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
-        {/* Card 1: Support / Inbox Summary */}
         <section className="flex flex-col justify-between rounded-2xl bg-[#121526] border border-white/[0.07] p-5">
           <div>
             <div className="flex items-center justify-between mb-4">
               <div className="flex items-center gap-2 text-[15px] font-medium text-[#F1F3FA]">
                 <Mail className="w-4 h-4 text-[#8B95B5]" />
                 <span className="font-display">Support</span>
-                <span className="text-[#4E5775]" aria-hidden="true">
-                  ·
-                </span>
+                <span className="text-[#4E5775]" aria-hidden="true">·</span>
                 <span className="text-[#8B95B5] text-sm">Summary</span>
               </div>
               <span className="text-xs font-medium text-[#A594FD] tabular-nums">
@@ -179,20 +176,17 @@ export const OverviewDashboard: React.FC<OverviewDashboardProps> = ({
           >
             <Sparkles className="w-4 h-4 text-[#9D8DFB] shrink-0" />
             <span className="truncate">
-              Dream AI: {pendingInquiries.length} inquiries ready for replies
+              Infinity X AI: {pendingInquiries.length} inquiries ready for replies
             </span>
           </button>
         </section>
 
-        {/* Card 2: Calendar / Schedule Today */}
         <section className="flex flex-col rounded-2xl bg-[#121526] border border-white/[0.07] p-5">
           <div className="flex items-center justify-between mb-4">
             <div className="flex items-center gap-2 text-[15px] font-medium text-[#F1F3FA]">
               <Calendar className="w-4 h-4 text-[#8B95B5]" />
               <span className="font-display">Schedule</span>
-              <span className="text-[#4E5775]" aria-hidden="true">
-                ·
-              </span>
+              <span className="text-[#4E5775]" aria-hidden="true">·</span>
               <span className="text-[#8B95B5] text-sm">Today</span>
             </div>
             <button
@@ -204,7 +198,6 @@ export const OverviewDashboard: React.FC<OverviewDashboardProps> = ({
             </button>
           </div>
 
-          {/* 9 AM - 5 PM Timeline matching screenshot */}
           <div className="relative flex-1 flex gap-3 min-h-[235px]">
             <div className="flex flex-col justify-between text-[11px] font-mono-tabular text-[#64748B] py-0.5 select-none shrink-0">
               {HOURS.map((h) => (
@@ -240,9 +233,7 @@ export const OverviewDashboard: React.FC<OverviewDashboardProps> = ({
                     className={`w-full text-left rounded-lg border px-3 py-2 transition-colors ${styleClasses}`}
                   >
                     <div className="flex items-center gap-2">
-                      <span
-                        className={`w-1.5 h-1.5 rounded-full shrink-0 ${barColor}`}
-                      />
+                      <span className={`w-1.5 h-1.5 rounded-full shrink-0 ${barColor}`} />
                       <span className="text-xs font-medium text-[#F1F3FA] truncate">
                         {block.title}
                       </span>
@@ -257,7 +248,6 @@ export const OverviewDashboard: React.FC<OverviewDashboardProps> = ({
           </div>
         </section>
 
-        {/* Card 3: Study Brief & Layered Diagrams */}
         <section className="flex flex-col justify-between rounded-2xl bg-[#121526] border border-white/[0.07] p-5">
           <div>
             <div className="flex items-center justify-between mb-4">
@@ -268,7 +258,6 @@ export const OverviewDashboard: React.FC<OverviewDashboardProps> = ({
               <span className="text-xs text-[#7C85A3]">2 active guides</span>
             </div>
 
-            {/* Atmospheric Violet Mountain Visual Banner matching Research Brief */}
             <div className="relative h-28 rounded-xl overflow-hidden border border-white/[0.06] bg-gradient-to-b from-[#1D1B4B] via-[#261B54] to-[#13172C] flex items-center justify-center mb-4">
               <svg
                 aria-hidden="true"
@@ -335,19 +324,15 @@ export const OverviewDashboard: React.FC<OverviewDashboardProps> = ({
         </section>
       </div>
 
-      {/* Row 2: 7/5 Asymmetric Split matching Screenshot */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
-        {/* Lower Left: Workflows / Capabilities */}
         <section className="lg:col-span-7 rounded-2xl bg-[#121526] border border-white/[0.07] p-5">
           <div className="flex items-center justify-between mb-4">
             <div className="flex items-center gap-2 text-[15px] font-medium text-[#F1F3FA]">
               <Zap className="w-4 h-4 text-[#8B95B5]" />
               <span className="font-display">Workflows</span>
-              <span className="text-[#4E5775]" aria-hidden="true">
-                ·
-              </span>
+              <span className="text-[#4E5775]" aria-hidden="true">·</span>
               <span className="text-[#7DD3FC] text-sm font-normal">
-                Dream AI
+                Infinity X AI
               </span>
             </div>
             <span className="text-xs text-[#7C85A3]">4 capabilities</span>
@@ -364,9 +349,7 @@ export const OverviewDashboard: React.FC<OverviewDashboardProps> = ({
                   className="w-full text-left flex items-center justify-between gap-4 rounded-xl bg-[#171B30] hover:bg-[#1D223D] border border-white/[0.05] hover:border-[#6D5DF6]/40 px-4 py-3 transition-colors group"
                 >
                   <div className="flex items-center gap-3.5 min-w-0">
-                    <div
-                      className={`w-9 h-9 rounded-xl flex items-center justify-center shrink-0 ${wf.iconBg}`}
-                    >
+                    <div className={`w-9 h-9 rounded-xl flex items-center justify-center shrink-0 ${wf.iconBg}`}>
                       <Icon className="w-4 h-4" />
                     </div>
                     <div className="min-w-0">
@@ -388,7 +371,6 @@ export const OverviewDashboard: React.FC<OverviewDashboardProps> = ({
           </div>
         </section>
 
-        {/* Lower Right: Today's Focus & Live Focus Score */}
         <section className="lg:col-span-5 flex flex-col justify-between rounded-2xl bg-[#121526] border border-white/[0.07] p-5">
           <div>
             <div className="flex items-center justify-between mb-4">
@@ -437,13 +419,11 @@ export const OverviewDashboard: React.FC<OverviewDashboardProps> = ({
                   ) : (
                     <Circle className="w-4 h-4 text-[#525B7A] shrink-0" />
                   )}
-                  <span
-                    className={`text-sm truncate ${
-                      task.completed
-                        ? "text-[#94A3B8] line-through"
-                        : "text-[#E2E8F0]"
-                    }`}
-                  >
+                  <span className={`text-sm truncate ${
+                    task.completed
+                      ? "text-[#94A3B8] line-through"
+                      : "text-[#E2E8F0]"
+                  }`}>
                     {task.title}
                   </span>
                 </button>
@@ -451,7 +431,6 @@ export const OverviewDashboard: React.FC<OverviewDashboardProps> = ({
             </div>
           </div>
 
-          {/* Focus Score Sub-Card matching Screenshot */}
           <div className="mt-5 flex items-center justify-between gap-4 rounded-xl bg-gradient-to-r from-[#1A1A38] to-[#171A30] border border-[#6D5DF6]/20 p-4">
             <div>
               <p className="font-display text-sm font-semibold text-white">
