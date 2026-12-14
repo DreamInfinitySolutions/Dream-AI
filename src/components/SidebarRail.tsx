@@ -1,3 +1,4 @@
+
 import React from "react";
 import {
   Home,
@@ -20,7 +21,7 @@ const NAV_ITEMS: Array<{
   icon: React.ComponentType<{ className?: string }>;
 }> = [
   { id: "overview", label: "Home Overview", icon: Home },
-  { id: "assistant", label: "Dream AI Chat", icon: Sparkles },
+  { id: "assistant", label: "Infinity X AI Chat", icon: Sparkles },
   { id: "support", label: "Support Replies", icon: Mail },
   { id: "data", label: "Data & Schedule", icon: Search },
   { id: "study", label: "Study & Layers", icon: Layers },
@@ -33,22 +34,20 @@ export const SidebarRail: React.FC<SidebarRailProps> = ({
 }) => {
   return (
     <>
-      {/* Desktop Left Vertical Icon Rail */}
       <aside
         aria-label="Primary Navigation"
         className="hidden md:flex flex-col items-center justify-between w-[72px] shrink-0 h-screen sticky top-0 bg-[#0A0C15] border-r border-white/[0.06] py-5 z-30"
       >
         <div className="flex flex-col items-center gap-6 w-full">
-          {/* Given Dream AI Brand Logo */}
           <button
             type="button"
             onClick={() => onSelectSection("overview")}
-            title="Dream AI Home"
+            title="Infinity X AI Home"
             className="group relative w-11 h-11 rounded-xl overflow-hidden bg-[#12162A] border border-white/[0.1] hover:border-[#6D5DF6]/60 transition-colors flex items-center justify-center focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#6D5DF6]"
           >
             <img
               src="/assets/aistudio/1797257405174_caaee118.png"
-              alt="Dream AI Logo"
+              alt="Infinity X AI Logo"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover scale-110 group-hover:scale-125 transition-transform duration-200"
             />
@@ -56,7 +55,6 @@ export const SidebarRail: React.FC<SidebarRailProps> = ({
 
           <div className="w-8 h-px bg-white/[0.07]" />
 
-          {/* Navigation Stack */}
           <nav className="flex flex-col items-center gap-3 w-full px-3">
             {NAV_ITEMS.map((item) => {
               const Icon = item.icon;
@@ -87,13 +85,12 @@ export const SidebarRail: React.FC<SidebarRailProps> = ({
           </nav>
         </div>
 
-        {/* Bottom Brand Monogram */}
         <div className="flex flex-col items-center gap-2">
           <button
             type="button"
             onClick={() => onSelectSection("assistant")}
-            title="Ask Dream AI"
-            aria-label="Open Dream AI Assistant"
+            title="Ask Infinity X AI"
+            aria-label="Open Infinity X AI Assistant"
             className="w-10 h-10 rounded-xl bg-white/[0.03] hover:bg-white/[0.07] border border-white/[0.07] text-[#8E96B8] hover:text-white flex items-center justify-center transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#6D5DF6]"
           >
             <span className="font-display text-xs font-semibold tracking-tight">
@@ -103,7 +100,6 @@ export const SidebarRail: React.FC<SidebarRailProps> = ({
         </div>
       </aside>
 
-      {/* Mobile Bottom Navigation Bar (under 15% viewport height) */}
       <nav
         aria-label="Mobile Navigation"
         className="md:hidden fixed bottom-0 inset-x-0 z-40 h-14 bg-[#0A0C15]/95 backdrop-blur-md border-t border-white/[0.08] flex items-center justify-around px-2"
