@@ -107,7 +107,6 @@ export const DataExplorerView: React.FC<DataExplorerViewProps> = ({
 
   return (
     <div className="space-y-5">
-      {/* Search, Filter & AI Summary Toolbar */}
       <section className="rounded-2xl bg-[#121526] border border-white/[0.07] p-5 space-y-4">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
           <div className="relative flex-1">
@@ -141,13 +140,12 @@ export const DataExplorerView: React.FC<DataExplorerViewProps> = ({
               <span>
                 {isSummarizing
                   ? "Summarizing..."
-                  : `Summarize (${filteredRecords.length}) with Dream AI`}
+                  : `Summarize (${filteredRecords.length}) with Infinity X AI`}
               </span>
             </button>
           </div>
         </div>
 
-        {/* Category Filter Tabs */}
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex flex-wrap items-center gap-1.5 p-1 rounded-xl bg-[#0D101D] border border-white/[0.05]">
             {CATEGORIES.map((cat) => (
@@ -247,7 +245,7 @@ export const DataExplorerView: React.FC<DataExplorerViewProps> = ({
             <div className="flex items-center justify-between mb-2">
               <div className="flex items-center gap-2 text-xs font-semibold text-[#C4B5FD]">
                 <Sparkles className="w-3.5 h-3.5" />
-                <span>Dream AI Filtered Summary</span>
+                <span>Infinity X AI Filtered Summary</span>
               </div>
               <button
                 type="button"
@@ -264,7 +262,6 @@ export const DataExplorerView: React.FC<DataExplorerViewProps> = ({
         )}
       </section>
 
-      {/* Filtered Records Grid */}
       {filteredRecords.length === 0 ? (
         <div className="rounded-2xl bg-[#121526] border border-white/[0.07] p-12 text-center">
           <p className="text-sm font-medium text-white">
@@ -309,3 +306,4 @@ export const DataExplorerView: React.FC<DataExplorerViewProps> = ({
     </div>
   );
 };
+              
