@@ -1,0 +1,6 @@
+{
+  "name": "Dream AI",
+  "description": "Multifunctional personal assistant, study guide, data explorer, and customer support workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
