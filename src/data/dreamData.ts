@@ -31,7 +31,7 @@ export const INITIAL_SUPPORT_INQUIRIES: SupportInquiry[] = [
     sender: "Elena Rostova",
     subject: "Clarification on spaced repetition flashcards",
     question:
-      "Can you briefly explain how Dream AI organizes spaced repetition notes and how I can export my study diagram?",
+      "Can you briefly explain how Infinity X AI organizes spaced repetition notes and how I can export my study diagram?",
     time: "Yesterday",
     category: "Account",
     status: "Pending",
