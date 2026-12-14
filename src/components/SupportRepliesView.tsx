@@ -1,3 +1,4 @@
+
 import React, { useState } from "react";
 import {
   Mail,
@@ -413,10 +414,11 @@ export const SupportRepliesView: React.FC<SupportRepliesViewProps> = ({
           </div>
         ) : (
           <div className="py-16 text-center text-sm text-[#94A3B8]">
-            Select or add an inquiry to draft a Dream AI auto-reply.
+            Select or add an inquiry to draft an Infinity X AI auto-reply.
           </div>
         )}
       </section>
     </div>
   );
 };
+            
