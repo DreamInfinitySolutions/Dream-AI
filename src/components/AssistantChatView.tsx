@@ -181,10 +181,11 @@ export const AssistantChatView: React.FC<AssistantChatViewProps> = ({
               <div className="h-full flex flex-col items-center justify-center text-center py-12 px-4">
                 {!logoError ? (
                   <img
-                    src="/assets/aistudio/1797257405174_caaee118.png"
-                    alt="Infinity X AI"
-                    onError={() => setLogoError(true)}
-                    className="w-16 h-16 rounded-2xl object-cover border border-white/15 mb-4"
+                 src="/assets/aistudio/1797257405174_caaee118.png"
+                 alt="Infinity X AI"
+                 onError={() => setLogoError(true)}
+                 referrerPolicy="no-referrer"
+                  className="w-16 h-16 rounded-2xl object-cover border border-white/15 mb-4"
                   />
                 ) : (
                   <div className="w-16 h-16 rounded-2xl bg-[#222647] border border-[#6D5DF6]/40 mb-4 flex items-center justify-center">
